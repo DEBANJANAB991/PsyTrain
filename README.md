@@ -23,7 +23,7 @@ Runs in desktop Chrome and on Apple Vision Pro (WebXR).
 
 Every medical and psychology student has to learn how to take a history from a patient who doesn't cooperate. Today they learn it from a textbook, from expensive actors, or on real patients. An actor can't play the same case ten times in a row, and afterwards nobody can point to the sentence where the interview went wrong.
 
-PsyTrain gives students a patient they can practise on as often as they want. They build a case in three clicks, sit down with a life-size patient in a 3D consultation room, talk to them out loud, and get turn-by-turn feedback at the end.
+PsyTrain gives students a patient they can practise with as often as they want. They build a case in three clicks, sit down with a life-size patient in a 3D consultation room, talk to them out loud, and get turn-by-turn feedback at the end.
 
 PsyTrain was built at the OTH Amberg-Weiden hackathon for the challenge *"Meet Your AI Patient: reinvent medical history-taking with AI and Apple Vision Pro"*.
 
